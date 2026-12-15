@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.2.1",
   "environment": "production",
   "port": 3002,
   "database": {
@@ -8,15 +8,15 @@
     "pool_size": 18
   },
   "cache": {
-    "ttl": 60,
-    "max_entries": 1900
+    "ttl": 540,
+    "max_entries": 400
   },
   "features": {
     "enable_notifications": false,
     "enable_analytics": true
   },
   "logging": {
-    "level": "debug",
+    "level": "info",
     "format": "json"
   }
 }
