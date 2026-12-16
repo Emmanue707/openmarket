@@ -1,18 +1,18 @@
 {
-  "version": "1.1.1",
+  "version": "1.2.1",
   "environment": "production",
-  "port": 3004,
+  "port": 3000,
   "database": {
     "host": "localhost",
     "port": 5432,
-    "pool_size": 19
+    "pool_size": 10
   },
   "cache": {
-    "ttl": 300,
-    "max_entries": 1300
+    "ttl": 540,
+    "max_entries": 1600
   },
   "features": {
-    "enable_notifications": false,
+    "enable_notifications": true,
     "enable_analytics": true
   },
   "logging": {
