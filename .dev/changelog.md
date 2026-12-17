@@ -1,17 +1,3 @@
-# Changelog
-
-## [1.1.3] - 2026-12-17
-
-### Added
-- Search filters for listings
-- Seller activity summary
-
-### Fixed
-- Session handling for concurrent users
-- Date formatting in reports
-
-### Changed
-- Improved query performance
-- Updated authentication flow
-
-Build 12205
+# Migrated to main project structure - 2026-12-17 13:18:47
+# This file is no longer needed
+# revision 32095
