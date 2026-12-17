@@ -1,15 +1,15 @@
 -- Database Schema Updates
--- Version: 1.0.7
+-- Version: 1.1.7
 -- Date: 2026-12-17
 
 ALTER TABLE users ADD COLUMN IF NOT EXISTS
     last_active TIMESTAMP DEFAULT NOW();
 
-CREATE INDEX IF NOT EXISTS idx_users_active_340
+CREATE INDEX IF NOT EXISTS idx_users_active_251
     ON users (last_active DESC);
 
 UPDATE app_config SET
-    cache_ttl = 540,
-    max_connections = 60,
+    cache_ttl = 300,
+    max_connections = 43,
     updated_at = NOW()
 WHERE env = 'production';
