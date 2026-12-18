@@ -1,12 +1,3 @@
-# TODO
-
-## Priority: High
-- [ ] Review feature request #33
-- [ ] Review feature request #54
-
-## Priority: Medium
-- [x] Fix issue #92
-- [x] Fix issue #133
-
-## Priority: Low
-- [ ] Update docs for module 4
+# Migrated to main project structure - 2026-12-18 18:03:01
+# This file is no longer needed
+# revision 30385
