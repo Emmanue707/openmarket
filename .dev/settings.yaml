@@ -3,17 +3,17 @@
 
 app:
   name: "OpenMarket PNG"
-  version: "1.1.2"
+  version: "1.2.2"
   locale: en_PG
 
 server:
   workers: 9
   timeout: 30
-  keep_alive: 87
+  keep_alive: 56
 
 security:
-  max_attempts: 4
-  session_ttl: 180
+  max_attempts: 6
+  session_ttl: 1380
 
 storage:
   provider: local
