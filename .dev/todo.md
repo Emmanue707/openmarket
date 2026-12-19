@@ -1,14 +1,3 @@
-# TODO
-
-## Priority: High
-- [ ] Review feature request #79
-- [ ] Review feature request #136
-- [ ] Review feature request #176
-- [ ] Review feature request #71
-
-## Priority: Medium
-- [x] Fix issue #194
-- [x] Fix issue #23
-
-## Priority: Low
-- [ ] Update docs for module 9
+# Migrated to main project structure - 2026-12-19 18:28:20
+# This file is no longer needed
+# revision 12679
