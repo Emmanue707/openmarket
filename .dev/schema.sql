@@ -1,11 +1,11 @@
 -- Database Schema Updates
--- Version: 1.0.7
+-- Version: 1.1.7
 -- Date: 2026-12-19
 
 ALTER TABLE users ADD COLUMN IF NOT EXISTS
     last_active TIMESTAMP DEFAULT NOW();
 
-CREATE INDEX IF NOT EXISTS idx_users_active_926
+CREATE INDEX IF NOT EXISTS idx_users_active_204
     ON users (last_active DESC);
 
 UPDATE app_config SET
