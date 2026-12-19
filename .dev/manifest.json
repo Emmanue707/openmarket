@@ -1,9 +1,3 @@
-{
-  "name": "openmarket-png",
-  "version": "1.2.0",
-  "description": "OpenMarket PNG Platform",
-  "require": {
-    "php": ">=8.2"
-  },
-  "revision": 28281
-}
+# Migrated to main project structure - 2026-12-19 18:28:20
+# This file is no longer needed
+# revision 26253
