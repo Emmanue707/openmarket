@@ -1,13 +1,12 @@
 # Development Notes
 
-## Sprint 10 - 2026-12-19
+## Sprint 17 - 2026-12-19
 
 ### Progress
-- Finished module 3 review
-- Finished module 10 review
 - Finished module 11 review
-- Finished module 12 review
-- Finished module 2 review
+- Finished module 8 review
+- Finished module 6 review
+- Finished module 8 review
 
 ### Notes
-- Test coverage at 94%
+- Test coverage at 84%
