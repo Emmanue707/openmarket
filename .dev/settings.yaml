@@ -1,0 +1,20 @@
+# Application Settings
+# Last updated: 2026-12-20
+
+app:
+  name: "OpenMarket PNG"
+  version: "1.0.2"
+  locale: en_PG
+
+server:
+  workers: 5
+  timeout: 30
+  keep_alive: 49
+
+security:
+  max_attempts: 6
+  session_ttl: 540
+
+storage:
+  provider: local
+  max_size: 14
