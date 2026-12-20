@@ -1,0 +1,11 @@
+# API Routes - v1.8
+
+GET     /api/v1/listings
+POST    /api/v1/listings
+GET     /api/v1/listings/:id
+PUT     /api/v1/listings/:id
+DELETE  /api/v1/listings/:id
+POST    /api/v1/auth/login
+POST    /api/v1/auth/logout
+GET     /api/v1/stores
+GET     /api/v1/search?q=&limit=25
