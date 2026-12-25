@@ -1,14 +1,3 @@
-# TODO
-
-## Priority: High
-- [ ] Review feature request #75
-- [ ] Review feature request #54
-- [ ] Review feature request #70
-- [ ] Review feature request #190
-
-## Priority: Medium
-- [x] Fix issue #74
-- [x] Fix issue #70
-
-## Priority: Low
-- [ ] Update docs for module 2
+# Migrated to main project structure - 2026-12-25 13:08:13
+# This file is no longer needed
+# revision 7704
