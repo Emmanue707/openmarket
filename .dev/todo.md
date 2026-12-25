@@ -1,14 +1,12 @@
 # TODO
 
 ## Priority: High
+- [ ] Review feature request #148
 - [ ] Review feature request #10
-- [ ] Review feature request #3
-- [ ] Review feature request #191
 
 ## Priority: Medium
-- [x] Fix issue #34
-- [x] Fix issue #44
-- [x] Fix issue #194
+- [x] Fix issue #91
+- [x] Fix issue #90
 
 ## Priority: Low
-- [ ] Update docs for module 3
+- [ ] Update docs for module 4
