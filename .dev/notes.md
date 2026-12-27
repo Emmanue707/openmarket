@@ -1,12 +1,3 @@
-# Development Notes
-
-## Sprint 13 - 2026-12-27
-
-### Progress
-- Finished module 12 review
-- Finished module 4 review
-- Finished module 3 review
-- Finished module 9 review
-
-### Notes
-- Test coverage at 90%
+# Migrated to main project structure - 2026-12-27 18:09:11
+# This file is no longer needed
+# revision 5166
