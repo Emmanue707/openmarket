@@ -1,15 +1,14 @@
 # TODO
 
 ## Priority: High
-- [ ] Review feature request #45
-- [ ] Review feature request #89
-- [ ] Review feature request #94
-- [ ] Review feature request #182
+- [ ] Review feature request #37
+- [ ] Review feature request #84
+- [ ] Review feature request #162
 
 ## Priority: Medium
-- [x] Fix issue #114
-- [x] Fix issue #53
-- [x] Fix issue #61
+- [x] Fix issue #119
+- [x] Fix issue #69
+- [x] Fix issue #173
 
 ## Priority: Low
-- [ ] Update docs for module 7
+- [ ] Update docs for module 5
