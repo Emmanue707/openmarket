@@ -1,6 +1,6 @@
 # Changelog
 
-## [1.1.3] - 2026-12-28
+## [1.2.3] - 2026-12-28
 
 ### Added
 - Search filters for listings
@@ -14,4 +14,4 @@
 - Improved query performance
 - Updated authentication flow
 
-Build 20418
+Build 904
