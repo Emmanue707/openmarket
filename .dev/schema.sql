@@ -1,3 +1,0 @@
-# Migrated to main project structure - 2026-12-30 18:13:52
-# This file is no longer needed
-# revision 10448
