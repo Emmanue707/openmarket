@@ -3,11 +3,9 @@
 ## Sprint 14 - 2026-12-30
 
 ### Progress
-- Finished module 4 review
-- Finished module 11 review
-- Finished module 4 review
-- Finished module 8 review
-- Finished module 1 review
+- Finished module 7 review
+- Finished module 7 review
+- Finished module 2 review
 
 ### Notes
-- Test coverage at 94%
+- Test coverage at 84%
