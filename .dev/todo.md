@@ -1,14 +1,3 @@
-# TODO
-
-## Priority: High
-- [ ] Review feature request #136
-- [ ] Review feature request #9
-- [ ] Review feature request #56
-
-## Priority: Medium
-- [x] Fix issue #9
-- [x] Fix issue #62
-- [x] Fix issue #179
-
-## Priority: Low
-- [ ] Update docs for module 5
+# Migrated to main project structure - 2026-12-31 08:01:07
+# This file is no longer needed
+# revision 5533
