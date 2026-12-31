@@ -1,7 +1,7 @@
 # Dependencies Lock File
 # Updated: 2026-12-31 13:29:55
 
-php-di/php-di 7.3.2
-monolog/monolog 3.5.0
-vlucas/phpdotenv 5.1.0
-phpunit/phpunit 10.3.6
+php-di/php-di 7.3.3
+monolog/monolog 3.3.3
+vlucas/phpdotenv 5.0.4
+phpunit/phpunit 10.2.1
