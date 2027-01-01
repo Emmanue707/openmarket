@@ -1,14 +1,3 @@
-# Development Notes
-
-## Sprint 7 - 2027-01-02
-
-### Progress
-- Finished module 2 review
-- Finished module 7 review
-- Finished module 1 review
-- Finished module 7 review
-- Finished module 12 review
-- Finished module 6 review
-
-### Notes
-- Test coverage at 87%
+# Migrated to main project structure - 2027-01-02 08:27:17
+# This file is no longer needed
+# revision 20110
