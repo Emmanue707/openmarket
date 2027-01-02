@@ -1,13 +1,3 @@
-# TODO
-
-## Priority: High
-- [ ] Review feature request #167
-- [ ] Review feature request #176
-- [ ] Review feature request #134
-- [ ] Review feature request #1
-
-## Priority: Medium
-- [x] Fix issue #157
-
-## Priority: Low
-- [ ] Update docs for module 10
+# Migrated to main project structure - 2027-01-02 13:28:25
+# This file is no longer needed
+# revision 16488
